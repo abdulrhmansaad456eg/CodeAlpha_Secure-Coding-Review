@@ -1,10 +1,10 @@
 # Secure Coding Review of a Flask Web Application
 
-A comprehensive cybersecurity internship project focusing on secure software development, vulnerability assessment, and remediation of a Flask web application.
+A cybersecurity internship project focused on secure software development: finding the vulnerabilities in a deliberately insecure Flask application, then fixing them and documenting the process.
 
 ## Project Overview
 
-This project demonstrates a complete secure coding review workflow, from identifying vulnerabilities in a deliberately insecure Flask application to implementing professional remediation measures. This project was built to practice identifying and fixing common Flask web application vulnerabilities.
+This project walks through a full secure coding review: identifying weaknesses in a Flask app that was written with intentional flaws, remediating each one, and verifying the fixes with static analysis tools.
 
 ## Project Structure
 
@@ -45,12 +45,12 @@ CodeAlpha_SecureCodingReview/
 │   ├── bandit_results.txt
 │   └── semgrep_results.txt
 │
-├── reports/               # Professional documentation
+├── reports/               # Review documentation
 │   └── Secure_Coding_Review_Report.docx
 │
-├── screenshots.py    # Screenshot generation script
-├── report.py         # Report generation script
-└── README.md                  
+├── presentation_slides/   # Summary slides (exported as PNG)
+│
+└── README.md
 ```
 
 ## Features
@@ -124,9 +124,10 @@ The fixed version maintains all features with security improvements:
 
 ## Installation
 
-1. Clone or download the project:
+1. Clone the repository:
 ```bash
-cd secure-coding-review
+git clone https://github.com/abdulrhmansaad456eg/CodeAlpha_SecureCodingReview.git
+cd CodeAlpha_SecureCodingReview
 ```
 
 2. Install Python 3.10 or higher
@@ -199,13 +200,11 @@ http://localhost:5000
 
 ### Bandit Scan
 ```bash
-cd secure-coding-review
 bandit -r vulnerable_app/ -o scan_results/bandit_results.txt
 ```
 
 ### Semgrep Scan
 ```bash
-cd secure-coding-review
 semgrep --config=auto vulnerable_app/ > scan_results/semgrep_results.txt
 ```
 
@@ -222,16 +221,14 @@ The project includes the following screenshots in the `screenshots/` directory:
 7. **Fixed Secure Code** - Remediated code with security improvements
 8. **File Upload Page** - Upload functionality interface
 
-## Learning Outcomes
+## What I Learned
 
-Through this project, the following cybersecurity concepts were explored:
-
-- **Injection Attacks**: Understanding SQL injection mechanics and prevention through parameterized queries
-- **Authentication Security**: Implementing secure password storage and session management
-- **Secure Configuration**: Properly configuring applications for production environments
-- **Input Validation**: Validating and sanitizing user input to prevent attacks
-- **Static Analysis**: Using automated tools to identify security vulnerabilities
-- **Secure Development Lifecycle**: Integrating security into the development process
+- **Injection attacks**: how SQL injection works and how parameterized queries prevent it
+- **Authentication security**: secure password storage and session management
+- **Secure configuration**: getting an application ready for production
+- **Input validation**: validating and sanitizing user input
+- **Static analysis**: using automated tools to catch vulnerabilities
+- **Secure development lifecycle**: where security fits into the development process
 
 ## Security Best Practices Demonstrated
 
@@ -258,7 +255,7 @@ This project addresses the following OWASP Top 10 categories:
 
 ## Report
 
-A comprehensive professional report documenting the entire secure coding review process is available at:
+A full write-up of the review process is available at:
 
 ```
 reports/Secure_Coding_Review_Report.docx
