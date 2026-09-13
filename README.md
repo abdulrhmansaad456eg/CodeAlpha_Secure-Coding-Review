@@ -221,6 +221,13 @@ The project includes the following screenshots in the `screenshots/` directory:
 7. **Fixed Secure Code** - Remediated code with security improvements
 8. **File Upload Page** - Upload functionality interface
 
+### SQL Injection Attack
+![SQL Injection Attack](screenshots/03_sql_injection_attack.png)
+
+### Vulnerable vs. Fixed Code
+![Vulnerable Code](screenshots/06_vulnerable_code.png)
+![Fixed Secure Code](screenshots/07_fixed_secure_code.png)
+
 ## What I Learned
 
 - **Injection attacks**: how SQL injection works and how parameterized queries prevent it
